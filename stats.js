@@ -1,11 +1,11 @@
 campaignParameters = {
 	campaignProjection: {
 		donationTarget: 8_400_000,
-		updatedAt: '2026-10-23',
-		donationSumBase: 1,
-		donationCountBase: 1,
-		donationAmountPerMinute: 90.663,
-		donationCountPerMinute: 3.078,
+		updatedAt: '2026-11-20',
+		donationSumBase: 3_709_940,
+		donationCountBase: 125_967,
+		donationAmountPerMinute: 38.971,
+		donationCountPerMinute: 1.365,
 		averageAmountPerDonation: 23.97
 	},
 	millionImpressionsPerDay: 4,
