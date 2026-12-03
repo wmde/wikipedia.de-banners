@@ -4,8 +4,8 @@ campaignParameters = {
 		updatedAt: '2026-11-20',
 		donationSumBase: 3_709_940,
 		donationCountBase: 125_967,
-		donationAmountPerMinute: 63.47,
-		donationCountPerMinute: 2.074,
+		donationAmountPerMinute: 65.784,
+		donationCountPerMinute: 2.134,
 		averageAmountPerDonation: 23.97
 	},
 	millionImpressionsPerDay: 4,
